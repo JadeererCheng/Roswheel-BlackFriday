@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roswheel Black Friday - Storytelling Minimalism</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700;900&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* 品牌指定底色 */
+            --brand-navy: #29304e;
+            --soft-white: #e5e7eb;
+            --accent-gold: #a68966;
+        }
+        body {
+            background-color: #0f172a;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        /* 海报主容器 */
+        .poster-canvas {
+            width: 1000px;
+            height: 600px;
+            position: relative;
+            background-image: url('haibao.webp'); 
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        /* 叠加特定透明度的品牌色蒙版 */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--brand-navy);
+            opacity: 0.82; 
+            z-index: 1;
+        }
+        /* 内容层 */
+        .content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            width: 100%;
+            padding: 0 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .brand-logo {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.8em; 
+            color: var(--soft-white);
+            margin-bottom: 4rem;
+            font-weight: 200;
+            opacity: 0.8;
+        }
+        .event-title {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 4rem;
+            color: var(--soft-white);
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+        .discount-hero {
+            font-family: 'Inter', sans-serif;
+            font-size: 9rem; /* 核心力度展示 */
+            font-weight: 900;
+            line-height: 0.9;
+            color: var(--soft-white);
+            margin-bottom: 2.5rem;
+            letter-spacing: -0.04em;
+        }
+        .discount-hero span {
+            font-size: 2.5rem;
+            font-weight: 400;
+            vertical-align: top;
+            margin-left: 0.2rem;
+            opacity: 0.9;
+        }
+        .desc-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: rgba(229, 231, 235, 0.6);
+            max-width: 550px;
+            line-height: 2;
+            letter-spacing: 0.15em; 
+            margin-bottom: 4rem;
+            text-transform: uppercase;
+        }
+        .cta-btn {
+            border: 0.5px solid rgba(229, 231, 235, 0.5);
+            padding: 1rem 3.5rem;
+            color: var(--soft-white);
+            font-size: 0.75rem;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            background-color: transparent;
+        }
+        .cta-btn:hover {
+            background-color: var(--soft-white);
+            color: var(--brand-navy);
+            border-color: var(--soft-white);
+        }
+    </style>
+</head>
+<body>
+
+<div class="poster-canvas">
+    <!-- 蒙版层确保文字的可读性，同时透出背景的故事感 -->
+    <div class="overlay"></div>
+    
+    <div class="content">
+        <!-- 极简品牌标识 -->
+        <div class="brand-logo">ROSWHEEL</div>
+        
+        <!-- 优雅的标题 -->
+        <h1 class="event-title">The Annual Event.</h1>
+        
+        <!-- 核心活动力度 -->
+        <div class="discount-hero">
+            40<span>% OFF</span>
+        </div>
+        
+        <!-- 强调品质与远征的英文描述 -->
+        <p class="desc-text">
+            Engineered for the long road.<br>
+            Professional Equipment for your next expedition.
+        </p>
+        
+        <!-- 极简交互按钮 -->
+        <a href="#" class="cta-btn">Shop The Collection</a>
+    </div>
+</div>
+
+</body>
+</html>
